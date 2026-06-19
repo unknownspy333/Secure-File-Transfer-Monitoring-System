@@ -1,0 +1,27 @@
+{
+  "watch_dirs": [
+    "./test_zone"
+  ],
+  "sensitive_dirs": [
+    "./test_zone/sensitive"
+  ],
+  "restricted_files": [
+    "./test_zone/restricted.txt"
+  ],
+  "suspicious_destinations": [
+    "D:\\",
+    "E:\\",
+    "F:\\",
+    "/media/",
+    "/mnt/usb",
+    "Dropbox",
+    "OneDrive",
+    "Google Drive",
+    "\\\\server",
+    "unknown_dest",
+    "temp_exfil"
+  ],
+  "log_file": "logs/transfer_monitor.log",
+  "hash_db": "logs/hash_db.json",
+  "report_dir": "reports"
+}
